@@ -17,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/omkailasmore/leetcode-solutions/tree/main/0001-two-sum/) | Easy |
 | [0013-roman-to-integer](https://github.com/omkailasmore/leetcode-solutions/tree/main/0013-roman-to-integer/) | Easy |
+| [0205-isomorphic-strings](https://github.com/omkailasmore/leetcode-solutions/tree/main/0205-isomorphic-strings/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -39,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0013-roman-to-integer](https://github.com/omkailasmore/leetcode-solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/omkailasmore/leetcode-solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/omkailasmore/leetcode-solutions/tree/main/0020-valid-parentheses/) | Easy |
+| [0205-isomorphic-strings](https://github.com/omkailasmore/leetcode-solutions/tree/main/0205-isomorphic-strings/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
