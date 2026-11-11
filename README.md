@@ -71,6 +71,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/omkailasmore/leetcode-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [2409-count-days-spent-together](https://github.com/omkailasmore/leetcode-solutions/tree/main/2409-count-days-spent-together/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/omkailasmore/leetcode-solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3789-minimum-cost-to-acquire-required-items](https://github.com/omkailasmore/leetcode-solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3886-sum-of-sortable-integers](https://github.com/omkailasmore/leetcode-solutions/tree/main/3886-sum-of-sortable-integers/) | Hard |
 ## Recursion
 |  |
@@ -266,4 +267,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/omkailasmore/leetcode-solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+## Greedy
+|  |
+| ------- |
+| [3789-minimum-cost-to-acquire-required-items](https://github.com/omkailasmore/leetcode-solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 <!---LeetCode Topics End-->
