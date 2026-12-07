@@ -120,6 +120,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/omkailasmore/leetcode-solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/omkailasmore/leetcode-solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/omkailasmore/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/omkailasmore/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/omkailasmore/leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/omkailasmore/leetcode-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/omkailasmore/leetcode-solutions/tree/main/2409-count-days-spent-together/) | Easy |
@@ -151,6 +152,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0070-climbing-stairs](https://github.com/omkailasmore/leetcode-solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/omkailasmore/leetcode-solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/omkailasmore/leetcode-solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/omkailasmore/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/omkailasmore/leetcode-solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/omkailasmore/leetcode-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3665-twisted-mirror-path-count](https://github.com/omkailasmore/leetcode-solutions/tree/main/3665-twisted-mirror-path-count/) | Medium |
@@ -344,6 +346,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/omkailasmore/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/omkailasmore/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/omkailasmore/leetcode-solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/omkailasmore/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
