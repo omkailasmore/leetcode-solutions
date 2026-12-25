@@ -104,6 +104,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0319-bulb-switcher](https://github.com/omkailasmore/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/omkailasmore/leetcode-solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/omkailasmore/leetcode-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/omkailasmore/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/omkailasmore/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/omkailasmore/leetcode-solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2409-count-days-spent-together](https://github.com/omkailasmore/leetcode-solutions/tree/main/2409-count-days-spent-together/) | Easy |
@@ -208,6 +209,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0067-add-binary](https://github.com/omkailasmore/leetcode-solutions/tree/main/0067-add-binary/) | Easy |
 | [0136-single-number](https://github.com/omkailasmore/leetcode-solutions/tree/main/0136-single-number/) | Easy |
 | [0268-missing-number](https://github.com/omkailasmore/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/omkailasmore/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/omkailasmore/leetcode-solutions/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/omkailasmore/leetcode-solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/omkailasmore/leetcode-solutions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
@@ -306,6 +308,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/omkailasmore/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/omkailasmore/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/omkailasmore/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/omkailasmore/leetcode-solutions/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -317,6 +320,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/omkailasmore/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/omkailasmore/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/omkailasmore/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/omkailasmore/leetcode-solutions/tree/main/1254-number-of-closed-islands/) | Medium |
